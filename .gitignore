@@ -1,0 +1,12 @@
+data/
+*.ndjson
+*.parquet
+*.csv
+*.json
+!.env.example
+.env
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+.DS_Store
